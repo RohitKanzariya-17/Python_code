@@ -1,5 +1,13 @@
-data = "Python,Java,C++,PHP"
+languages = ("python", "banana", "numpy", "pandas",
+             "matplot-lib", "seaborn", "z")
 
-result = data.split(",")
+print(languages)
+print(type(languages))
 
-print(result)
+
+languages = ("python", "java", "numpy", "pandas", "seaborn")
+
+print(languages[0])
+print(languages[2])
+print(languages[-1])
+print(languages[1:4])
