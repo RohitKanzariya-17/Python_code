@@ -1,5 +1,5 @@
-a = 10
-b = 20
+data = "Python,Java,C++,PHP"
 
-print(f"Addition = {a + b}")
-print(f"Multiplication = {a * b}")
+result = data.split(",")
+
+print(result)
