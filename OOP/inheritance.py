@@ -129,3 +129,19 @@
 # obj.show_B()
 # obj.show_C()
 # obj.show_D()
+
+
+
+# ? super() function
+
+class Father:
+    def __init__(self):
+        print("Father constructor")
+
+class Son(Father):
+    def __init__(self):
+        super().__init__()
+        print("Son constructor")
+
+
+s1 = Son()
